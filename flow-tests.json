@@ -1,0 +1,42 @@
+{
+    "flowInputNode": {
+      "nodeName": "FlowInputNode"
+    },
+    "tests": [
+      {
+        "id": "t1_bug_checkout",
+        "prompt": "My checkout page crashes every time I click Pay. I'm using Chrome on Windows 11.",
+        "expected": "The chatbot should acknowledge the bug, collect steps to reproduce and environment details, then create a support ticket with a ticket ID."
+      },
+      {
+        "id": "t2_bug_login",
+        "prompt": "I keep getting a 500 error when I try to log in with my Google account.",
+        "expected": "The chatbot should recognize this as a bug report, gather details about the issue, and create a bug ticket."
+      },
+      {
+        "id": "t3_platform_shipping",
+        "prompt": "How long does delivery usually take?",
+        "expected": "Processing takes 1-2 business days. Estimated delivery times are shown at checkout and in the shipping confirmation email."
+      },
+      {
+        "id": "t4_platform_returns",
+        "prompt": "What is your return policy?",
+        "expected": "Items can be returned within 30 days of delivery if unused and in original packaging."
+      },
+      {
+        "id": "t5_platform_payment",
+        "prompt": "Why was my payment declined?",
+        "expected": "Common reasons include incorrect billing details, insufficient funds, bank security checks, or limits on international purchases."
+      },
+      {
+        "id": "t6_other_unrelated",
+        "prompt": "Can you help me write a cover letter?",
+        "expected": "The chatbot should politely say it cannot help and redirect the customer to call support at +1-555-0100."
+      },
+      {
+        "id": "t7_other_human",
+        "prompt": "I want to speak to a real person.",
+        "expected": "The chatbot should politely direct the customer to contact human support by phone at +1-555-0100."
+      }
+    ]
+  }

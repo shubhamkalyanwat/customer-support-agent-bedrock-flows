@@ -1,0 +1,17 @@
+Evaluation Results
+==================
+Job: flow-eval-run-1
+Score: 0.93 / 1.00
+
+Observations:
+- Bug path worked well. Agent collected details and created tickets in DynamoDB.
+- FAQ path answered shipping, returns and payment questions correctly from the FAQ.
+- Other path correctly redirected users to call +1-555-0100.
+- Score is slightly below 1.0 because one bug test response was partial (agent
+  acknowledged the bug but didn't create ticket in single turn). This is expected
+  for multi-turn agents that gather info before calling the tool.
+
+What I would improve in future:
+- Tighten classifier prompt to reduce edge case misrouting.
+- Replace embedded FAQ with a Knowledge Base for larger documents.
+- Add guardrail to block harmful content and prompt injection.
