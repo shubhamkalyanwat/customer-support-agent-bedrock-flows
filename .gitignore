@@ -1,3 +1,7 @@
 .venv/
 venv/
-output_eval_dataset.jsonl
+.env
+*.pem
+*.key
+__pycache__/
+.DS_Store
